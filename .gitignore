@@ -1,0 +1,18 @@
+# Secrets / local env
+.env
+.env.*
+!.env.example
+*.key
+*credentials*.json
+*service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build / OS
+build/
+.DS_Store
+Thumbs.db
